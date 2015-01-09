@@ -35,12 +35,15 @@ Potential problems might occur in the actual implementation of the genetic algor
 The MVP for this project would be an animation that shows how a genetic algorithm works and how the problem it is applied upon develops. The sequence of images would be as follows: two parents out of a population are shown, then cut in half and these halves are put together. Under the hood a whole new generation is created of which two individual are then chosen and displayed, starting the whole system all over again. Alongside the animation, there should be displayed what generation is shown and how the fitness of the map is developing.
  
 ![](https://github.com/ovanholthe/Images/raw/master/parents.png) 
+
 Step 1
 
 ![](https://github.com/ovanholthe/Images/raw/master/reproduction.png)
+
 Step 2
 
 ![](https://github.com/ovanholthe/Images/raw/master/child.png) 
+
 Step 3
 
 ## Optional implementations 
