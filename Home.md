@@ -32,11 +32,17 @@ The first part of the project will be to make a proper visualization of the coun
 Potential problems might occur in the actual implementation of the genetic algorithm in Javascript. In Python this was well achievable, but my Python skills are certainly a lot better than my JS-skills. Once it works however, visualizing everything with D3 should not be too difficult. 
 
 ## Minimal Valid Product (MVP)
-The MVP for this project would be an animation that shows how a genetic algorithm works and how the problem it is applied upon develops. The sequence of images would be as follows: two parents out of a population are shown, then cut in half and these halves are put together. Under the hood a whole new generation is created of which two individual are then chosen and displayed, starting the whole system all over again. Alongside the animation, there should be displayed what generation is shown and how the fitness of the map is developing.  
+The MVP for this project would be an animation that shows how a genetic algorithm works and how the problem it is applied upon develops. The sequence of images would be as follows: two parents out of a population are shown, then cut in half and these halves are put together. Under the hood a whole new generation is created of which two individual are then chosen and displayed, starting the whole system all over again. Alongside the animation, there should be displayed what generation is shown and how the fitness of the map is developing.
+ 
+![](https://github.com/ovanholthe/Images/raw/master/parents.png) 
+Step 1
+
+![](https://github.com/ovanholthe/Images/raw/master/reproduction.png)
+Step 2
+
+![](https://github.com/ovanholthe/Images/raw/master/child.png) 
+Step 3
 
 ## Optional implementations 
 - Possibility for the user to change parameters in the genetic algorithm. 
 - Smooth transitions between images using the transition functions of D3.  
-
-***********
-Sketches are following. I am still a bit behind because of my exam this past Thursday. 
