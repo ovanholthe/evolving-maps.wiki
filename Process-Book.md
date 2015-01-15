@@ -5,3 +5,9 @@ The first individual for a genetic algorithm is created: the map of the USA is c
 
 ## 13/01/2015
 Fixed the data needed to run the genetic algorithm. It is now complete and in the correct format. 
+
+## 14/01/2015
+The first step toward a functioning genetic algorithm in d3 are taken. I decided to implement the hill climber algorithm for solving the problem first, that is almost done
+
+## 15/01/2015
+The hill climber is fully operational and colors the map live. Progress in the genetic algorithm is also made. 
