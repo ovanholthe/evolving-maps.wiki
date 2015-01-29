@@ -52,3 +52,4 @@ Step 3
 
 ## Result
 The result of the project is an operational website, that gives an explanation about the mechanism of a genetic algorithm applied on the map-coloring problem. Several animations are shown, including one that shows step by step how new individuals are formed. 
+![](https://github.com/ovanholthe/Images/raw/master/sa1.png)
