@@ -42,3 +42,14 @@ parameters.
 * Voeg headers toe om uitleg te geven aan de structuur van de code. 
 
 * Zet de data die je gebruikt van de states in aparte JSON-file.
+
+## Week 4
+### Tim van Laar
+
+* Geef commentaar bij de functies zelf, daar gebeurt een hoop maar wordt geen uitleg gegeven. 
+
+* Pas hier en daar naamgeving aan, bijvoorbeeld bij sommige functies waarvan de naam niet duidelijk het proces erachter beschrijft. 
+
+* Pas de regellengte hier en daar even aan. 
+
+* Geef een korte beschrijving van de volgorde waarin de setTimeouts en setIntervals werken, om zo de flow van het programma te verduidelijken. 
