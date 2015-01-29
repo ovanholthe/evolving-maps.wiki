@@ -49,3 +49,6 @@ Step 3
 ## Optional implementations 
 - Possibility for the user to change parameters in the genetic algorithm. 
 - Smooth transitions between images using the transition functions of D3.  
+
+## Result
+The result of the project is an operational website, that gives an explanation about the mechanism of a genetic algorithm applied on the map-coloring problem. Several animations are shown, including one that shows step by step how new individuals are formed. 
