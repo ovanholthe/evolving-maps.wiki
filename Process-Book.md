@@ -30,8 +30,14 @@ The algorithm works in the correct way, thus showing improvement and if running 
 ## 23/01/2015
 The animation can be run, but shows some serious bugs. 
 
-## 24/01/2015
+## 26/01/2015
 The main animation is now bug free. Restructuring of the algorithm was necessary and a couple of return values had to be changed. 
 
-## 25/01/2015
+## 27/01/2015
 The storytelling around the algorithm is almost completed. I did decide not to implement transitions at first, because that would probably take up to must time. 
+
+## 28/01/2015
+The storytelling is now done. The website displays a story about how a genetic algorithm works, with animation to clarify certain steps. Also, a beginning is made with variable parameters by user input. 
+
+## 29/01/2015
+A couple of parameters that can be set by user input are now operational. The lay-out of the site is finished and a small adaptations in the algorithm have been made (to see if the outcomes could be optimized). 
