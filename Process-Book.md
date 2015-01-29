@@ -14,3 +14,24 @@ The hill climber is fully operational and colors the map live. Progress in the g
 
 ## 16/01/2015
 Almost all the functions needed for the genetic algorithm are now in the file and working (one is not yet complete). 
+
+## 19/01/2015
+All the function needed in the genetic algorithm are functioning. 
+
+## 20/01/2015
+The algorithm is now operating, but does not work properly yet. The outcomes show that the process is not an optimization, meaning that newer generations do not show signs of improvement. 
+
+## 21/01/2015
+Debugging turned out to be a tedious task. A couple of adaptations in parameters and functions had to be made to alter the data structures in such a way that the right things came out. The algorithm is now showing improvement. 
+
+## 22/01/2015
+The algorithm works in the correct way, thus showing improvement and if running long enough, it even produces a map with zero collisions. Work on the animation has started.  
+
+## 23/01/2015
+The animation can be run, but shows some serious bugs. 
+
+## 24/01/2015
+The main animation is now bug free. Restructuring of the algorithm was necessary and a couple of return values had to be changed. 
+
+## 25/01/2015
+The storytelling around the algorithm is almost completed. I did decide not to implement transitions at first, because that would probably take up to must time. 
